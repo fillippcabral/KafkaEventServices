@@ -1,0 +1,11 @@
+C:\Dev\Projects\KafkaEventService\KafkaEventsModels\bin\Debug\net8.0\KafkaEventsInfraestructure.deps.json
+C:\Dev\Projects\KafkaEventService\KafkaEventsModels\bin\Debug\net8.0\KafkaEventsInfraestructure.dll
+C:\Dev\Projects\KafkaEventService\KafkaEventsModels\bin\Debug\net8.0\KafkaEventsInfraestructure.pdb
+C:\Dev\Projects\KafkaEventService\KafkaEventsModels\obj\Debug\net8.0\KafkaEventsInfraestructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Dev\Projects\KafkaEventService\KafkaEventsModels\obj\Debug\net8.0\KafkaEventsInfraestructure.AssemblyInfoInputs.cache
+C:\Dev\Projects\KafkaEventService\KafkaEventsModels\obj\Debug\net8.0\KafkaEventsInfraestructure.AssemblyInfo.cs
+C:\Dev\Projects\KafkaEventService\KafkaEventsModels\obj\Debug\net8.0\KafkaEventsInfraestructure.csproj.CoreCompileInputs.cache
+C:\Dev\Projects\KafkaEventService\KafkaEventsModels\obj\Debug\net8.0\KafkaEventsInfraestructure.dll
+C:\Dev\Projects\KafkaEventService\KafkaEventsModels\obj\Debug\net8.0\refint\KafkaEventsInfraestructure.dll
+C:\Dev\Projects\KafkaEventService\KafkaEventsModels\obj\Debug\net8.0\KafkaEventsInfraestructure.pdb
+C:\Dev\Projects\KafkaEventService\KafkaEventsModels\obj\Debug\net8.0\ref\KafkaEventsInfraestructure.dll

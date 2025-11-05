@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "MGaZod+FJbcVK4aieUvluqXPPOPK36vn20ft+n5r13Y=",
+  "Source": "KafkaEventService",
+  "BasePath": "_content/KafkaEventService",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

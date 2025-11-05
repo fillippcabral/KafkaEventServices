@@ -1,0 +1,6 @@
+@KafkaEventService_HostAddress = http://localhost:5001
+
+GET {{KafkaEventService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

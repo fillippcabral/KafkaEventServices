@@ -1,0 +1,34 @@
+[
+  {
+    "ContainingType": "KafkaEventService.Controllers.UserEventsController",
+    "Method": "Get",
+    "RelativePath": "events",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "limitUsers",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KafkaEventService.Controllers.UserEventsController",
+    "Method": "Post",
+    "RelativePath": "events",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "user",
+        "Type": "KafkaEventsModels.User",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
